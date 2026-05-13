@@ -1,0 +1,24 @@
+[project]
+name = "agent-tool-pipeline-trace"
+version = "0.1.0"
+description = "JSONL structured event log for agent pipelines — one JSON line per event, typed convenience methods + generic event() writer, read-back + summary helpers."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Chris Moore" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pipeline_trace*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
